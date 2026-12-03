@@ -1,25 +1,24 @@
 # acentaProje — 5 kurumsal site
 
-Bu repo, Halil'in tek bir Windows VPS'te yayınlayacağı 5 sitenin kodunu tutar.
+Bu repo, Halil'in tek bir Windows sunucuda yayınladığı 5 sitenin kodunu tutar.
 Ayrıntılı plan: `docs/PLAN.md`. Plan dokümanının canlı sürümü:
 https://claude.ai/artifact/Gouz19yn7Tp6hGYV6JDgbs
 
-## Mevcut durum ve sıra
+## Mevcut durum
 
-1. **Locktech (locktech.com.tr)** — ŞU AN BUNUNLA BAŞLANIYOR. Önce bitirilecek.
-2. Taşımacılık (3 marka, tek uygulama)
-3. Acenta (Ankara Kültür Gezi)
+Beş sitenin hepsi yayında (Locktech, 3 taşımacılık markası, acenta). Son durum, açık işler ve yayın akışı: `docs/notlar/devir-notu.md`.
 
-Locktech'te ilk adım: ana sayfanın görsel tasarım taslağını hazırlayıp Halil'e onaylatmak, sonra koda dökmek.
+- **Locktech:** Yayında; dokunulmayacak ("locktech elleme").
+- **Taşımacılık** (`src/Tasimacilik`) ve **Acenta** (`src/Acenta`): Yayında; değişiklikler bu iki projede.
 
 ## Teknik kararlar
 
-- **Barındırma:** Tek Windows VPS (Windows Server 2022, IIS). Vercel kullanılmıyor.
+- **Barındırma:** Tek sunucu: İsimtescil VDS 185.33.234.70 (Windows Server 2019, IIS). Vercel kullanılmıyor.
 - **Teknoloji:** ASP.NET Core (Razor Pages veya MVC), .NET 8 LTS. Hepsi C#.
 - **Veritabanı:** SQL Server Express, yalnızca gereken yerde (acenta turları). Locktech ve taşımacılık statik içerik + iletişim formu.
 - **SSL:** win-acme (Let's Encrypt). **Yönlendirmeler:** IIS URL Rewrite, ayrı bir "Redirects" sitesi.
-- **Yayın:** GitHub Actions → VPS (Web Deploy). VPS henüz alınmadı.
-- **Domainler:** İsimtescil'de kayıtlı, DNS oradan girilecek.
+- **Yayın:** `araclar\yayin-paketi.ps1` ile zip paketi; Halil sunucuya kopyalayıp `sunucu-kurulum.ps1 -Islem Guncelle` çalıştırır (ayrıntı: devir notu).
+- **Domainler:** İsimtescil'de kayıtlı, DNS oradan yönetiliyor.
 
 ## Siteler
 
@@ -44,7 +43,7 @@ El yazısı domain listesi: `docs/notlar/domain-listesi-el-yazisi.jpg`
 - İletişim (kartvizitten): İvedik OSB 1362 Cadde No:34, Yenimahalle / ANKARA · +90 554 264 00 90 (telefon ve WhatsApp) · info@locktech.com.tr. Sitede kişi adı geçmez.
 - Sayfalar: Ana sayfa, Ürünler (her ürüne ayrı sayfa + PDF föy), Çözümler (konteyner, tanker, lojistik aracı, kasa, gümrük kargo takibi), Hakkımızda, İletişim / Teklif İste.
 
-## Taşımacılık (sonra)
+## Taşımacılık
 
 - Üç marka aynı firmanın yan markaları. Tek ASP.NET Core uygulaması, gelen Host'a göre marka (logo, ad, renk, metin) seçer.
 - Telefon/WhatsApp/adres ortak. Her markanın metinleri FARKLI yazılmalı (kopya içerik riski). Tek Google İşletme profili.
@@ -53,7 +52,7 @@ El yazısı domain listesi: `docs/notlar/domain-listesi-el-yazisi.jpg`
 - D2 belgeli. Hizmetler üç markaya dağıtıldı: Selçuklu = turlar ve gezi, Otobüs Kirala = kiralama, Transfer = transfer, etkinlik ve kongre.
 - Logolar ve tasarım Claude'da.
 
-## Acenta (sonra)
+## Acenta
 
 - Acenta unvanı: Anadolu Selçuklu Organizasyon Turizm · TÜRSAB belge no: 15385 · Telefon ve WhatsApp: +90 542 716 69 11 · E-posta: selcuklutravel@gmail.com · Yetkili: Erkan Gündoğdu (sitede kişi adı kullanılmıyor).
 - Örnek alınan siteler (yapı ve akış için, tasarım kopyalanmaz): https://binhantur.com/ ve https://turiz.com.tr/
