@@ -12,8 +12,6 @@ Beş sitenin hepsi yayında. Hepsi tek sunucuda: İsimtescil VDS 185.33.234.70, 
 | Selçuklu Turizm, Ankara Otobüs Kirala, Ankara Turizm Transfer | Yayında; tek uygulama (`src/Tasimacilik`), marka gelen alan adına göre seçiliyor. |
 | Ankara Kültür Gezi (acenta) | Yayında, SSL'li; ankarakulturgezi.com, .com.tr ve kulturgezi.com.tr. Panelde 2 tur yayında. |
 
-Not: `CLAUDE.md`'deki "Mevcut durum ve sıra" bölümü ile "VPS henüz alınmadı / Windows Server 2022" satırları eski kaldı; güncellenmeli.
-
 ## Yayın akışı (her değişiklikte)
 
 1. Dal aç (`ozellik/...` ya da `duzeltme/...`), değişikliği yap, yerelde dene.
