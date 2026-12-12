@@ -47,6 +47,8 @@ public static class Site
     public const string TelefonBaglantisi = "tel:+905542640090";
     /// <summary>Panelden değiştirilebilen iletişim e-postası.</summary>
     public static string Eposta => Ayarlar.AyarDeposu.GorunenEposta;
+    /// <summary>Müşteri takip paneli (ayrı uygulama, locktech-panel reposu).</summary>
+    public const string PanelAdresi = "https://panel.locktech.com.tr";
     public const string AcikAdres = "İvedik OSB 1362 Cadde No:34, Yenimahalle / ANKARA";
 
     // Locktech markasının sahibi olan şirket (KVKK metninde veri sorumlusu)

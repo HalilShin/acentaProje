@@ -3,8 +3,8 @@
 @{
     ViewData["Title"] = S("Locktech — Akıllı Kilit Sistemleri | GPS Takipli Elektronik Kilit", "Locktech — Smart Lock Systems | GPS-Tracked Electronic Locks");
     ViewData["Description"] = S(
-        "Konteyner, tanker ve kamyon kasaları için 4G, GNSS, Bluetooth ve RFID destekli akıllı elektronik kilitler ve video telematik. Locktech, Ankara.",
-        "Smart electronic locks with 4G, GNSS, Bluetooth and RFID, plus video telematics, for containers, tankers and truck bodies. Locktech, Ankara, Türkiye.");
+        "Lojistik, enerji ve altyapı, akaryakıt ve maden sahaları, depo ve gümrük, kasa ve değerli taşıma için 4G, GNSS, Bluetooth ve RFID destekli akıllı elektronik kilitler. Locktech, Ankara.",
+        "Smart electronic locks with 4G, GNSS, Bluetooth and RFID for logistics, energy and utilities, fuel and mining sites, warehouses and customs, safes and valuables transport. Locktech, Ankara, Türkiye.");
     ViewData["Bolum"] = "ana";
     ViewData["Tr"] = "/";
     ViewData["En"] = "/en";
@@ -15,13 +15,13 @@
     <span class="eyebrow">4G · GNSS · Bluetooth · RFID</span>
     @if (En)
     {
-        <h1>Smart Security,<br>the <em>New Standard</em> in Logistics</h1>
-        <p class="lead">Keep track of your containers, tankers and truck bodies wherever they are. Locktech electronic locks report their location in real time, open only for authorised people and alert you the moment someone tampers with them.</p>
+        <h1>Smart Locks,<br><em>Full Control</em> at Every Door</h1>
+        <p class="lead">From containers and tankers to energy sites, warehouses and valuables in transit: monitor everything you lock, wherever it is. Locktech electronic locks report their location in real time, open only for authorised people and alert you the moment someone tampers with them.</p>
     }
     else
     {
-        <h1>Akıllı Güvenlik,<br>Lojistikte <em>Yeni Standart</em></h1>
-        <p class="lead">Konteyner, tanker ve kamyon kasalarınızı nerede olursa olsun izleyin. Locktech elektronik kilitleri konumu anlık bildirir, yalnızca yetkili kişiye açılır ve müdahale edildiği anda size haber verir.</p>
+        <h1>Akıllı Kilit,<br>Her Kapıda <em>Tam&nbsp;Kontrol</em></h1>
+        <p class="lead">Konteyner ve tankerden enerji tesislerine, depolardan değerli taşımaya kadar kilitlediğiniz her şeyi nerede olursa olsun izleyin. Locktech elektronik kilitleri konumu anlık bildirir, yalnızca yetkili kişiye açılır ve müdahale edildiği anda size haber verir.</p>
     }
     <div class="cta">
       <a class="btn btn-primary" href="@Yollar.Teklif()">@S("Teklif İste", "Get a Quote") <svg class="i"><use href="#arrow"/></svg></a>
@@ -100,6 +100,30 @@
   <div class="cell"><svg class="i"><use href="#bell"/></svg>@S("Anlık Bildirim", "Instant Alerts")</div>
   <div class="cell"><svg class="i"><use href="#link"/></svg>@S("Çoklu Kilit Zincirleme", "Multi-Lock Cascading")</div>
 </div></div></div>
+
+<section class="alanlar" id="kullanim-alanlari"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">@S("Kullanım alanları", "Where it is used")</span><h2>@S("Yalnızca lojistik değil", "Not just logistics")</h2></div>
+    <p>@S("Kilitlenen ve uzaktan izlenmesi gereken her kapı, kapak ve vana için. Aynı kilit ve aynı panel; farklı sahalar.", "For every door, hatch and valve that is locked and needs remote oversight. The same lock and the same panel, on very different sites.")</p>
+  </div>
+  <div class="sgrid">
+    <div class="scard"><div class="ic"><svg class="i"><use href="#truck"/></svg></div>
+      <h3>@S("Lojistik ve taşımacılık", "Logistics and transport")</h3>
+      <p>@S("Konteyner, tanker ve kamyon kasaları; yol boyunca konum ve kapı durumu.", "Containers, tankers and truck bodies, with location and door status along the route.")</p></div>
+    <div class="scard"><div class="ic"><svg class="i"><use href="#bolt"/></svg></div>
+      <h3>@S("Enerji ve altyapı", "Energy and utilities")</h3>
+      <p>@S("Trafo ve dağıtım panoları, baz istasyonları, boru hattı vanaları, su ve doğalgaz tesisleri.", "Substations and distribution cabinets, telecom base stations, pipeline valves, water and gas facilities.")</p></div>
+    <div class="scard"><div class="ic"><svg class="i"><use href="#flame"/></svg></div>
+      <h3>@S("Akaryakıt, kimya, maden", "Fuel, chemicals, mining")</h3>
+      <p>@S("Patlayıcı ortamlar için ATEX gövdeli kilitler: tanker kapakları, depolama tesisleri, maden sahaları.", "ATEX-housed locks for explosive atmospheres: tanker hatches, storage facilities, mining sites.")</p></div>
+    <div class="scard"><div class="ic"><svg class="i"><use href="#customs"/></svg></div>
+      <h3>@S("Depo, antrepo, gümrük", "Warehouses, bonded stores, customs")</h3>
+      <p>@S("Depo kapıları, antrepolar ve mühürlü gümrük taşımaları; kim, ne zaman açtı kayıtlı.", "Warehouse doors, bonded stores and sealed customs transit, with a record of who opened what and when.")</p></div>
+    <div class="scard"><div class="ic"><svg class="i"><use href="#safe"/></svg></div>
+      <h3>@S("Kasa ve değerli taşıma", "Safes and valuables")</h3>
+      <p>@S("Nakit ve değerli eşya taşıma, kasa ve kabinler; yalnızca yetkili kişiye, izinli yerde açılır.", "Cash and valuables in transit, safes and cabinets that open only for authorised people, in permitted places.")</p></div>
+  </div>
+</div></div></section>
 
 <section class="products" id="urunler"><div class="wrap">
   <div class="sec-head">
