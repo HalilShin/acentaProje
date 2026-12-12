@@ -54,6 +54,9 @@
     <symbol id="download" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
     <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12l1-8z"/></symbol>
+    <symbol id="flame" viewBox="0 0 24 24"><path d="M12 21.5c-4 0-7-2.8-7-6.6 0-3.3 2.2-5.4 3.6-7.4.4 1.8 1.3 3 2.6 3.6C11.4 7.7 12.6 5 15 2.5c.3 3 4 5.5 4 10.4 0 4.6-3 8.6-7 8.6z"/><path d="M12 21.5c-1.7 0-3-1.3-3-3.1 0-1.9 1.6-3 2.3-4.4.9 1.3 3.7 2.4 3.7 4.6 0 1.6-1.3 2.9-3 2.9z"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
     <symbol id="alert" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19L12 4zM12 10v4.5M12 17.2v.3"/></symbol>
   </defs>
 </svg>
@@ -81,8 +84,10 @@
     <a class="@(bolum == "cozumler" ? "on" : null)" href="@Yollar.Cozumler">@S("Çözümler", "Solutions")</a>
     <a class="@(bolum == "hakkimizda" ? "on" : null)" href="@Yollar.Hakkimizda">@S("Hakkımızda", "About")</a>
     <a class="@(bolum == "iletisim" ? "on" : null)" href="@Yollar.Iletisim">@S("İletişim", "Contact")</a>
+    <a class="menu-panel" href="@Site.PanelAdresi">@S("Panel Girişi", "Panel Login")</a>
   </nav>
   <div class="nav-end">
+    <a class="btn btn-ghost btn-panel" href="@Site.PanelAdresi"><svg class="i" aria-hidden="true"><use href="#lock"/></svg>@S("Panel Girişi", "Panel Login")</a>
     <a class="btn btn-primary" href="@Yollar.Teklif()">@S("Teklif İste", "Get a Quote")</a>
     <label class="burger" for="menu-ac" aria-label="@S("Menü", "Menu")"><svg class="i"><use href="#menu"/></svg></label>
   </div>
@@ -96,7 +101,7 @@
   <div class="cols">
     <div>
       <a class="logo" href="@Yollar.Ana"><span class="mark"></span><span><b>LOCK<i>TECH</i></b><small>@S("AKILLI KİLİT SİSTEMLERİ", "SMART LOCK SYSTEMS")</small></span></a>
-      <p style="margin-top:16px;max-width:34ch">@S("Lojistik ve taşımacılık için akıllı kilit ve araç telematiği çözümleri.", "Smart lock and vehicle telematics solutions for logistics and transport.")</p>
+      <p style="margin-top:16px;max-width:34ch">@S("Lojistik, enerji, akaryakıt, depo ve değerli taşıma için akıllı kilit ve telematik çözümleri.", "Smart lock and telematics solutions for logistics, energy, fuel, warehousing and valuables transport.")</p>
     </div>
     <div><h4>@S("Ürünler", "Products")</h4><ul>
       @foreach (var urun in UrunKatalogu.Tumu)
